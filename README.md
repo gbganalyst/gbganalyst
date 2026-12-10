@@ -104,4 +104,3 @@ Beginners’ Artificial Intelligence & Python Programming Book for Primary and J
 
 [![Most-used languages across my public repositories](https://github-stats-extended.vercel.app/api/top-langs/?username=gbganalyst&layout=compact)](https://github.com/gbganalyst?tab=repositories)
 
-[View contribution activity](https://github.com/gbganalyst#year-list-container) · [Browse my repositories](https://github.com/gbganalyst?tab=repositories)
