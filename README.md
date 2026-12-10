@@ -98,11 +98,10 @@ Beginners’ Artificial Intelligence & Python Programming Book for Primary and J
 <a href = 'https://https://www.linkedin.com/in/ezekiel-ogundepo/'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/></a> 
 <a href = 'https://www.github.com/gbganalyst'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/></a> 
 
-<h2> My GitHub Stats <img src='https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif' width='32px'> </h2>
+## My GitHub Stats
 
-<a href="https://github.com/gbganalyst/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=gbganalyst&count_private=true&show_icons=true&theme=radical"/>
-</a>
-<a href="https://github.com/gbganalyst/convoychat">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbganalyst"/>
-</a>
+[![GitHub activity statistics for Ezekiel Adebayo Ogundepo](https://github-stats-extended.vercel.app/api?username=gbganalyst&show_icons=true&theme=radical)](https://github.com/gbganalyst#year-list-container)
+
+[![Most-used languages across my public repositories](https://github-stats-extended.vercel.app/api/top-langs/?username=gbganalyst&layout=compact)](https://github.com/gbganalyst?tab=repositories)
+
+[View contribution activity](https://github.com/gbganalyst#year-list-container) · [Browse my repositories](https://github.com/gbganalyst?tab=repositories)
